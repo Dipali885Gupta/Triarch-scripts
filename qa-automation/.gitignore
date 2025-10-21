@@ -1,0 +1,7 @@
+.env
+node_modules/
+reports/
+reports/playwright-report/
+.npm/
+.vscode/
+*.log

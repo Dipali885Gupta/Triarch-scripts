@@ -1,0 +1,154 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e8]:
+    - navigation [ref=e12]:
+      - generic [ref=e13]:
+        - link "riArch" [ref=e15] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e17]: riArch
+        - generic [ref=e19] [cursor=pointer]: 
+      - generic [ref=e21]:
+        - generic [ref=e23]: 
+        - textbox "Filter Menu" [ref=e24]
+        - generic [ref=e27] [cursor=pointer]: 
+      - list [ref=e29]:
+        - listitem [ref=e30]:
+          - link "ArchAI Assistant" [ref=e32] [cursor=pointer]:
+            - /url: /ArchAI
+            - generic [ref=e34]: 
+            - generic [ref=e35]: ArchAI Assistant
+        - listitem [ref=e36]:
+          - link "Session History" [ref=e38] [cursor=pointer]:
+            - /url: /session-history
+            - generic [ref=e40]: 
+            - generic [ref=e41]: Session History
+        - listitem [ref=e42]:
+          - link "Bookmarked Queries" [ref=e44] [cursor=pointer]:
+            - /url: /queries-bookmarked
+            - generic [ref=e46]: 
+            - generic [ref=e47]: Bookmarked Queries
+        - listitem [ref=e48]:
+          - generic [ref=e49]:
+            - generic [ref=e50] [cursor=pointer]:
+              - generic [ref=e52]: 
+              - generic [ref=e53]: Master Data
+              - generic [ref=e55]: 
+            - text:   
+        - listitem [ref=e56]:
+          - generic [ref=e58] [cursor=pointer]:
+            - generic [ref=e60]: 
+            - generic [ref=e61]: Saas
+            - generic [ref=e63]: 
+        - listitem [ref=e64]:
+          - generic [ref=e65]:
+            - generic [ref=e66] [cursor=pointer]:
+              - generic [ref=e68]: 
+              - generic [ref=e69]: Administration
+              - generic [ref=e71]: 
+            - text:          
+        - listitem [ref=e72]:
+          - link [ref=e74] [cursor=pointer]:
+            - /url: /setting-management
+    - generic [ref=e75]:
+      - navigation "breadcrumb" [ref=e80]:
+        - list [ref=e81]:
+          - listitem [ref=e82] [cursor=pointer]:
+            - generic [ref=e84]: 
+            - text: ArchAI Assistant
+      - generic [ref=e88]:
+        - generic [ref=e89]:
+          - heading "ArchAI Assistant" [level=1] [ref=e91]
+          - generic [ref=e93]:
+            - button "New Advisory Session" [ref=e94] [cursor=pointer]:
+              - generic [ref=e95]: +
+              - text: New Advisory Session
+            - text: +
+            - group "Panel toggles" [ref=e96]:
+              - button "" [ref=e97] [cursor=pointer]:
+                - generic [ref=e98]: 
+              - button "" [ref=e99] [cursor=pointer]:
+                - generic [ref=e100]: 
+              - button "" [ref=e101] [cursor=pointer]:
+                - generic [ref=e102]: 
+            - text: 
+        - generic [ref=e107]:
+          - generic [ref=e109]:
+            - generic [ref=e111]:
+              - paragraph [ref=e112]:
+                - generic [ref=e113]: 
+                - text: New Advisory Session
+              - text: Ask specific building code questions for instant compliance guidance
+            - text: 
+            - generic [ref=e115]:
+              - generic [ref=e116]: 
+              - combobox [ref=e117]:
+                - option "California" [selected]
+                - option "Georgia"
+                - option "Los Angeles"
+          - generic [ref=e120]:
+            - generic [ref=e121]:
+              - generic [ref=e123]: 
+              - heading "Welcome to TriArch's ArchAI" [level=2] [ref=e124]
+              - paragraph [ref=e125]: Ask any building code question and get intelligent responses with federal code interpretations and local amendments.
+            - generic [ref=e126]:
+              - heading "Example Code Questions:" [level=1] [ref=e127]
+              - button "Restaurant seating 150 - what egress width do I need? " [ref=e128] [cursor=pointer]:
+                - generic [ref=e129]:
+                  - generic [ref=e130]: Restaurant seating 150 - what egress width do I need?
+                  - generic [ref=e131]: 
+              - button "Ventilation CFM calculation for 3,000 sq ft gym " [ref=e132] [cursor=pointer]:
+                - generic [ref=e133]:
+                  - generic [ref=e134]: Ventilation CFM calculation for 3,000 sq ft gym
+                  - generic [ref=e135]: 
+              - button "Exterior deck on Group R-2 - fire rating requirements? " [ref=e136] [cursor=pointer]:
+                - generic [ref=e137]:
+                  - generic [ref=e138]: Exterior deck on Group R-2 - fire rating requirements?
+                  - generic [ref=e139]: 
+            - generic [ref=e142]:
+              - generic [ref=e143]: 
+              - strong [ref=e144]: "Smart Scrolling:"
+              - text: Scroll up to read earlier messages, new replies won't interrupt your reading.
+              - generic [ref=e145]: 
+              - strong [ref=e146]: "Auto-Reconnect:"
+              - text: Disconnects on inactivity and restores automatically.
+              - generic [ref=e147]: 
+              - strong [ref=e148]: "Timeout Management:"
+              - text: Get clear warnings before disconnecting.
+          - generic [ref=e150]:
+            - generic [ref=e152]:
+              - textbox "Type your message..." [ref=e153]
+              - button "" [ref=e154] [cursor=pointer]:
+                - generic [ref=e155]: 
+            - generic [ref=e157]: "Press Enter to send, Shift+Enter for new line | ✅ Connected with ArchAI (timeout: 2 min idle)"
+    - generic [ref=e161]:
+      - navigation [ref=e162]:
+        - list [ref=e163]:
+          - listitem [ref=e164]:
+            - generic [ref=e165] [cursor=pointer]:
+              - img [ref=e168]
+              - generic [ref=e169]: admin
+        - generic:
+          - list:
+            - listitem
+      - generic [ref=e170]:
+        - text:  
+        - generic [ref=e174] [cursor=pointer]: 
+  - alert [ref=e175]:
+    - generic [ref=e178]:
+      - paragraph [ref=e180]:
+        - text: This website uses cookies to ensure you get the best experience on the website.
+        - generic [ref=e181]:
+          - text: If you continue to browse, then you agree to our
+          - link "Cookie Policy" [ref=e182] [cursor=pointer]:
+            - /url: /gdpr-cookie-consent/cookie
+          - text: and
+          - link "Privacy Policy" [ref=e183] [cursor=pointer]:
+            - /url: /gdpr-cookie-consent/privacy
+          - text: .
+      - button "Accept" [ref=e184] [cursor=pointer]
+  - generic [ref=e186]:
+    - heading [level=5]
+    - button "Close" [ref=e187] [cursor=pointer]
+```
