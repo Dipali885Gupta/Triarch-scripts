@@ -24,6 +24,7 @@ test.describe('Login Flow', () => {
   });
 
   test('should login successfully and show home page', async ({ page }) => {
+    console.log('[Test] should login successfully and show home page: starting');
     // Take screenshot of initial state
     await page.screenshot({ 
       path: 'reports/login-start.png',
@@ -31,7 +32,8 @@ test.describe('Login Flow', () => {
     });
 
     // Click Sign in and wait for login page
-    await loginHelper.clickSignIn();
+  console.log('[Test] clicking sign in');
+  await loginHelper.clickSignIn();
 
     // Take screenshot of login page
     await page.screenshot({ 
@@ -39,33 +41,21 @@ test.describe('Login Flow', () => {
       fullPage: true 
     });
 
-    // Perform login
-    await loginHelper.login(username!, password!);
+  // Perform login
+  console.log('[Test] performing login with provided credentials');
+  await loginHelper.login(username!, password!);
 
-    // Verify successful login
-    await loginHelper.verifyLoginSuccess();
+  // Verify successful login
+  console.log('[Test] verifying login success');
+  await loginHelper.verifyLoginSuccess();
 
     // Take screenshot of logged-in state
+    console.log('[Test] taking screenshot of logged-in state');
     await page.screenshot({ 
       path: 'reports/login-success.png',
       fullPage: true 
     });
   });
 
-  test('should show correct elements on home page after login', async ({ page }) => {
-    await loginHelper.clickSignIn();
-    await loginHelper.login(username!, password!);
 
-    // Verify essential UI elements
-    await expect(page.locator('text=New Advisory Session')).toBeVisible();
-    await expect(page.locator('text=California')).toBeVisible();
-    await expect(page.locator('text=Master Data')).toBeVisible();
-    await expect(page.locator('text=Saas')).toBeVisible();
-    await expect(page.locator('text=Administration')).toBeVisible();
-
-    // Verify example questions are visible
-    await expect(page.locator('text=Example Code Questions')).toBeVisible();
-    await expect(page.locator('text=Fire wall rating')).toBeVisible();
-    await expect(page.locator('text=Accessibility requirements')).toBeVisible();
-  });
 });

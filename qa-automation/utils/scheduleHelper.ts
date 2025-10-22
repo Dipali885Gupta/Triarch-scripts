@@ -12,6 +12,7 @@ export class ScheduleHelper {
    * @returns Promise that resolves when navigation to schedule demo page is complete
    */
   async clickScheduleExpertCall(): Promise<void> {
+    console.log('[ScheduleHelper] clickScheduleExpertCall: waiting for Schedule Expert Call button');
     // Wait for button to be visible
     await this.page.waitForSelector('text=Schedule Expert Call', {
       state: 'visible',
@@ -19,6 +20,7 @@ export class ScheduleHelper {
     });
 
     // Click the button and wait for navigation
+    console.log('[ScheduleHelper] clickScheduleExpertCall: clicking Schedule Expert Call');
     await Promise.all([
       this.page.waitForURL('**/schedule-demo'),
       this.page.click('text=Schedule Expert Call')
@@ -26,6 +28,7 @@ export class ScheduleHelper {
 
     // Verify we landed on the correct page
     const currentUrl = this.page.url();
+    console.log(`[ScheduleHelper] clickScheduleExpertCall: landed on ${currentUrl}`);
     if (!currentUrl.includes('/schedule-demo')) {
       throw new Error(`Expected to navigate to schedule demo page but ended up at: ${currentUrl}`);
     }
@@ -37,6 +40,7 @@ export class ScheduleHelper {
    */
   async verifyScheduleDemoButton(): Promise<boolean> {
     try {
+      console.log('[ScheduleHelper] verifyScheduleDemoButton: checking presence of Schedule Demo button');
       // Check for button using multiple reliable selectors
       const button = this.page.locator([
         'button:has-text("Schedule Demo")',
@@ -55,6 +59,7 @@ export class ScheduleHelper {
       const isVisible = await button.first().isVisible();
       const isEnabled = await button.first().isEnabled();
 
+      console.log(`[ScheduleHelper] verifyScheduleDemoButton: visible=${isVisible} enabled=${isEnabled}`);
       return isVisible && isEnabled;
     } catch (error) {
       console.error('Failed to verify Schedule Demo button:', error);
@@ -67,10 +72,12 @@ export class ScheduleHelper {
    * @returns Promise that resolves when page is loaded
    */
   async waitForScheduleDemoPage(): Promise<void> {
+    console.log('[ScheduleHelper] waitForScheduleDemoPage: waiting for networkidle');
     await this.page.waitForLoadState('networkidle');
     
     // Additional verification that we're on the right page
     const pageTitle = await this.page.title();
+    console.log(`[ScheduleHelper] waitForScheduleDemoPage: page title="${pageTitle}"`);
     if (!pageTitle.toLowerCase().includes('schedule') && !pageTitle.toLowerCase().includes('demo')) {
       throw new Error(`Unexpected page title: ${pageTitle}`);
     }
