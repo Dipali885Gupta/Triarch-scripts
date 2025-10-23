@@ -14,23 +14,28 @@ test.describe('Schedule Demo Flow', () => {
   });
 
   test('should navigate to schedule demo page successfully', async ({ page }) => {
+    console.log('[Test] schedule-demo: starting navigation test');
     // Take screenshot of initial state
     await page.screenshot({ 
       path: 'reports/schedule-demo-initial.png',
       fullPage: true 
     });
 
-    // Click Schedule Expert Call button and verify navigation
-    await scheduleHelper.clickScheduleExpertCall();
+  // Click Schedule Expert Call button and verify navigation
+  console.log('[Test] schedule-demo: clicking Schedule Expert Call');
+  await scheduleHelper.clickScheduleExpertCall();
     
-    // Verify URL
-    await expect(page).toHaveURL(/.*\/schedule-demo/);
+  // Verify URL
+  console.log('[Test] schedule-demo: asserting schedule-demo URL');
+  await expect(page).toHaveURL(/.*\/schedule-demo/);
 
-    // Wait for page to be fully loaded
-    await scheduleHelper.waitForScheduleDemoPage();
+  // Wait for page to be fully loaded
+  console.log('[Test] schedule-demo: waiting for schedule demo page to fully load');
+  await scheduleHelper.waitForScheduleDemoPage();
 
-    // Verify Schedule Demo button is present
-    const isButtonPresent = await scheduleHelper.verifyScheduleDemoButton();
+  // Verify Schedule Demo button is present
+  console.log('[Test] schedule-demo: verifying Schedule Demo button presence');
+  const isButtonPresent = await scheduleHelper.verifyScheduleDemoButton();
     expect(isButtonPresent).toBeTruthy();
 
     // Take screenshot of final state
